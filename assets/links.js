@@ -10,7 +10,7 @@
 
   var FALLBACK = {
     social: [
-      { name: 'LinkedIn', url: 'https://www.linkedin.com/in/felix-goat-academy/' },
+      { name: 'LinkedIn', url: 'https://www.linkedin.com/in/felix-nikolas-prehn/' },
       { name: 'YouTube', url: 'https://www.youtube.com/@felixprehn' },
       { name: 'Instagram', url: 'https://www.instagram.com/felixfriendsga/' },
       { name: 'X', url: 'https://x.com/felixprehn' }
